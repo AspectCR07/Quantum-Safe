@@ -1,0 +1,13 @@
+# Local dependencies
+node_modules/
+
+# Local databases and states
+db/certificates.json
+
+# Local keys and credentials
+keys/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

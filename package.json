@@ -1,0 +1,16 @@
+{
+  "name": "quantum-safe-certificates",
+  "version": "1.0.0",
+  "description": "Quantum-Safe Academic Certificate Issuance and Verification Platform",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test_pqc.js"
+  },
+  "dependencies": {
+    "@noble/post-quantum": "^0.2.0",
+    "express": "^4.19.2",
+    "qrcode": "^1.5.3"
+  }
+}

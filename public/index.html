@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum-Safe Academic Credentials Verification Platform</title>
+  <meta name="description" content="A state-of-the-art academic certificate issuance and verification portal secured by post-quantum cryptography (ML-DSA and ML-KEM).">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;600;700;900&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Background Animated Particles -->
+  <div class="cyber-grid"></div>
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+
+  <div class="app-container">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">
+          <i class="fa-solid fa-shield-halved logo-glow"></i>
+        </div>
+        <div class="brand-text">
+          <h2>QUANTUM-SAFE</h2>
+          <span>CREDENTIALS HUB</span>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <a href="#dashboard" class="nav-item active" id="nav-dashboard">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="#admin" class="nav-item" id="nav-admin">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>Admin (Issue)</span>
+        </a>
+        <a href="#verify" class="nav-item" id="nav-verify">
+          <i class="fa-solid fa-circle-check"></i>
+          <span>Verification Portal</span>
+        </a>
+        <a href="#sandbox" class="nav-item" id="nav-sandbox">
+          <i class="fa-solid fa-bug"></i>
+          <span>Tamper Sandbox</span>
+        </a>
+        <a href="#keys" class="nav-item" id="nav-keys">
+          <i class="fa-solid fa-key"></i>
+          <span>University Keys</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-indicator">
+          <span class="status-dot online"></span>
+          <span class="status-text">Network Guard: Active</span>
+        </div>
+        <div class="crypto-standard">
+          <span>NIST FIPS-204 (ML-DSA)</span>
+          <span>NIST FIPS-203 (ML-KEM)</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      
+      <!-- Top header bar -->
+      <header class="top-header">
+        <div class="header-title">
+          <h1 id="page-title">Security Dashboard</h1>
+          <p id="page-subtitle">Overview of system health and cryptographic statistics</p>
+        </div>
+        <div class="user-profile">
+          <div class="security-level">
+            <span class="level-label">PQC Security Level:</span>
+            <span class="level-badge quantum-safe">Quantum Safe</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- VIEW: Dashboard -->
+      <section id="view-dashboard" class="view-section active">
+        <div class="grid-stats">
+          <div class="stat-card">
+            <div class="stat-icon purple-glow"><i class="fa-solid fa-id-card"></i></div>
+            <div class="stat-details">
+              <h3>Certificates Issued</h3>
+              <p class="stat-number" id="stat-issued-count">0</p>
+              <span class="stat-trend"><i class="fa-solid fa-arrow-up"></i> Real-time Active</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon teal-glow"><i class="fa-solid fa-bolt"></i></div>
+            <div class="stat-details">
+              <h3>Verification Success Rate</h3>
+              <p class="stat-number">100%</p>
+              <span class="stat-trend"><i class="fa-solid fa-shield-halved"></i> Integrity Ensured</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon gold-glow"><i class="fa-solid fa-microchip"></i></div>
+            <div class="stat-details">
+              <h3>Quantum Threat Status</h3>
+              <p class="stat-number threat-level text-safe">SECURED</p>
+              <span class="stat-trend text-glow-teal">ML-DSA Signatures Active</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <!-- Information Panel -->
+          <div class="info-card glass-panel">
+            <h2>Post-Quantum Cryptographic Shielding</h2>
+            <p>Traditional digital signature systems such as <strong>RSA</strong> and <strong>ECDSA</strong> rely on the mathematical complexity of integer factorization and elliptic curve discrete logarithms. A powerful quantum computer running <strong>Shor's Algorithm</strong> can easily solve these problems, rendering classical signatures useless.</p>
+            <p>This platform integrates <strong>ML-DSA</strong> (Module-Lattice Digital Signature Algorithm, FIPS 204) and <strong>ML-KEM</strong> (Module-Lattice Key Encapsulation Mechanism, FIPS 203) to build an impenetrable defense.</p>
+            
+            <div class="pqc-tech-row">
+              <div class="tech-item">
+                <h4><i class="fa-solid fa-pen-nib text-teal"></i> ML-DSA-65</h4>
+                <p>NIST Standard for Digital Signatures. Used to sign certificate hashes. Ensures authentication, non-repudiation, and prevents alterations.</p>
+              </div>
+              <div class="tech-item">
+                <h4><i class="fa-solid fa-key-skeleton text-purple"></i> ML-KEM-768</h4>
+                <p>NIST Standard for Key Encapsulation. Establishes a secure key exchange to encrypt sensitive details, ensuring storage confidentiality.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Logs / Status Panel -->
+          <div class="system-logs-card glass-panel">
+            <h2>Cryptographic Action Log</h2>
+            <div class="terminal-box" id="system-logs">
+              <div class="log-line"><span class="log-time">[21:39:34]</span> <span class="log-success">SYS</span> Platform successfully initialized.</div>
+              <div class="log-line"><span class="log-time">[21:39:35]</span> <span class="log-info">PQC</span> ML-DSA-65 University Signature key loaded.</div>
+              <div class="log-line"><span class="log-time">[21:39:35]</span> <span class="log-info">DB</span> Connected to mock local certificate store.</div>
+              <div class="log-line"><span class="log-time">[21:39:36]</span> <span class="log-success">SYS</span> Secure channels active. Standing by for certificate issuance.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: Admin (Issue) -->
+      <section id="view-admin" class="view-section">
+        <div class="form-grid">
+          <!-- Issuance Form -->
+          <div class="glass-panel form-card">
+            <h2>Issue Quantum-Safe Certificate</h2>
+            <form id="issue-form">
+              <div class="form-group">
+                <label for="student-name">Student Full Name</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-user"></i>
+                  <input type="text" id="student-name" required placeholder="e.g. Isha Rana">
+                </div>
+              </div>
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="register-number">Register Number</label>
+                  <div class="input-wrapper">
+                    <i class="fa-solid fa-hashtag"></i>
+                    <input type="text" id="register-number" required placeholder="e.g. 2026CS8891">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="degree">Degree Plan</label>
+                  <div class="input-wrapper">
+                    <i class="fa-solid fa-user-graduate"></i>
+                    <input type="text" id="degree" required placeholder="e.g. B.Tech AI & ML">
+                  </div>
+                </div>
+              </div>
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="cgpa">Cumulative GPA (CGPA)</label>
+                  <div class="input-wrapper">
+                    <i class="fa-solid fa-star"></i>
+                    <input type="number" id="cgpa" step="0.01" min="0" max="10" required placeholder="e.g. 9.1">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="grad-year">Graduation Year</label>
+                  <div class="input-wrapper">
+                    <i class="fa-solid fa-calendar"></i>
+                    <input type="number" id="grad-year" required placeholder="e.g. 2026">
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group toggle-group">
+                <div class="toggle-container">
+                  <span class="toggle-label">
+                    <strong>Enable Confidentiality Shielding (ML-KEM + AES-GCM)</strong>
+                    <p class="toggle-desc">Encrypt sensitive student marks, GPA, and IDs during storage and transmission.</p>
+                  </span>
+                  <label class="switch">
+                    <input type="checkbox" id="encrypt-toggle">
+                    <span class="slider round"></span>
+                  </label>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-glow" id="btn-issue">
+                <i class="fa-solid fa-circle-plus"></i> Generate & Sign Certificate
+              </button>
+            </form>
+          </div>
+
+          <!-- Issuance Visualizer & Result -->
+          <div class="glass-panel visualizer-card">
+            <h2>Cryptographic Signing Pipeline</h2>
+            
+            <!-- Hashing/Signing Pipeline Animation -->
+            <div class="pipeline-container" id="pipeline-anim">
+              <div class="pipeline-step" id="step-hash">
+                <div class="step-badge"><i class="fa-solid fa-hashtag"></i></div>
+                <div class="step-info">
+                  <h4>SHA-256 Hashing</h4>
+                  <p>Awaiting payload...</p>
+                </div>
+                <div class="step-status"><i class="fa-regular fa-circle"></i></div>
+              </div>
+              <div class="pipeline-step" id="step-sign">
+                <div class="step-badge"><i class="fa-solid fa-signature"></i></div>
+                <div class="step-info">
+                  <h4>ML-DSA-65 Signature</h4>
+                  <p>Awaiting university private key...</p>
+                </div>
+                <div class="step-status"><i class="fa-regular fa-circle"></i></div>
+              </div>
+              <div class="pipeline-step" id="step-encrypt">
+                <div class="step-badge"><i class="fa-solid fa-lock"></i></div>
+                <div class="step-info">
+                  <h4>ML-KEM + AES Protection</h4>
+                  <p>Optional confidentiality layer...</p>
+                </div>
+                <div class="step-status"><i class="fa-regular fa-circle"></i></div>
+              </div>
+            </div>
+
+            <!-- Issuance Successful Box (Hidden by default) -->
+            <div class="issue-result" id="issue-result-box" style="display: none;">
+              <div class="success-banner">
+                <i class="fa-solid fa-circle-check animate-bounce"></i>
+                <div>
+                  <h3>Certificate Signed Successfully!</h3>
+                  <p id="cert-success-id">ID: QSC-XXXXXX</p>
+                </div>
+              </div>
+
+              <div class="result-actions">
+                <button class="btn btn-outline" id="btn-download-cert">
+                  <i class="fa-solid fa-file-arrow-down"></i> Download Certificate (.qsc)
+                </button>
+                <button class="btn btn-outline" id="btn-download-key" style="display: none;">
+                  <i class="fa-solid fa-key"></i> Download Decryption Key
+                </button>
+              </div>
+
+              <!-- Certificate Preview Card -->
+              <div class="certificate-preview" id="cert-preview-card">
+                <div class="cert-header">
+                  <i class="fa-solid fa-award"></i>
+                  <h4>OFFICIAL DIGITAL TRANSCRIPT</h4>
+                  <span class="cert-badge">QUANTUM SECURE</span>
+                </div>
+                <div class="cert-body">
+                  <div class="cert-details-col">
+                    <p class="cert-label">Student Name</p>
+                    <p class="cert-val" id="preview-name">Isha Rana</p>
+                    <p class="cert-label">Degree</p>
+                    <p class="cert-val" id="preview-degree">B.Tech AI & ML</p>
+                    <div class="cert-row">
+                      <div>
+                        <p class="cert-label">CGPA</p>
+                        <p class="cert-val" id="preview-cgpa">9.10</p>
+                      </div>
+                      <div>
+                        <p class="cert-label">Graduation Year</p>
+                        <p class="cert-val" id="preview-year">2026</p>
+                      </div>
+                    </div>
+                    <div class="cert-meta">
+                      <p><strong>Certificate ID:</strong> <span id="preview-id">QSC-XXXX</span></p>
+                      <p><strong>Issue Date:</strong> <span id="preview-date">2026-07-18</span></p>
+                    </div>
+                  </div>
+                  <div class="cert-qr-col">
+                    <img id="preview-qr" src="" alt="QR Code Verification">
+                    <span>Scan to Verify</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: Verification Portal -->
+      <section id="view-verify" class="view-section">
+        <div class="verification-grid">
+          <!-- Upload/Lookup Controls -->
+          <div class="glass-panel upload-card">
+            <h2>Select Verification Method</h2>
+            
+            <div class="tab-control">
+              <button class="tab-btn active" id="tab-btn-file"><i class="fa-solid fa-file"></i> Upload Certificate File</button>
+              <button class="tab-btn" id="tab-btn-lookup"><i class="fa-solid fa-database"></i> Search Certificate DB</button>
+            </div>
+
+            <!-- Upload File Area -->
+            <div class="tab-content active" id="tab-content-file">
+              <div class="drop-zone" id="drop-zone-cert">
+                <i class="fa-solid fa-cloud-arrow-up drop-icon"></i>
+                <p>Drag & Drop Certificate File (.qsc)</p>
+                <span>or click to browse local files</span>
+                <input type="file" id="input-cert-file" accept=".qsc,.json" style="display: none;">
+              </div>
+              <div class="file-loaded-info" id="file-loaded-banner" style="display: none;">
+                <i class="fa-solid fa-file-code"></i>
+                <div class="file-details">
+                  <h4 id="loaded-filename">certificate.qsc</h4>
+                  <p id="loaded-filesize">0 KB</p>
+                </div>
+                <button id="btn-remove-file" class="btn-icon"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+
+              <!-- Private Key Upload for Encrypted Certs -->
+              <div class="decryption-key-container" id="decryption-key-section" style="display: none;">
+                <div class="alert alert-info">
+                  <i class="fa-solid fa-lock-open"></i>
+                  <div>
+                    <strong>Encrypted Certificate Detected</strong>
+                    <p>This certificate is encrypted using post-quantum ML-KEM-768. Please provide the ML-KEM Private Decryption Key to view and verify the student details.</p>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="input-decryption-key">ML-KEM Private Decryption Key (Hex or Upload file)</label>
+                  <div class="key-upload-wrapper">
+                    <input type="text" id="input-decryption-key" placeholder="Enter Hex Key...">
+                    <button class="btn btn-outline" id="btn-browse-key-file"><i class="fa-solid fa-file-import"></i> Browse</button>
+                    <input type="file" id="input-key-file" accept=".key,.txt" style="display: none;">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Database Lookup Area -->
+            <div class="tab-content" id="tab-content-lookup">
+              <div class="form-group">
+                <label for="lookup-cert-id">Certificate Registration ID</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                  <input type="text" id="lookup-cert-id" placeholder="e.g. QSC-A1B2C3D4">
+                </div>
+              </div>
+              <button class="btn btn-primary" id="btn-db-lookup"><i class="fa-solid fa-search"></i> Retrieve Certificate</button>
+            </div>
+
+            <button class="btn btn-primary btn-glow btn-block" id="btn-start-verification" style="margin-top: 20px;" disabled>
+              <i class="fa-solid fa-shield-halved"></i> Run Quantum-Safe Verification
+            </button>
+          </div>
+
+          <!-- Verification Results Console -->
+          <div class="glass-panel verification-console-card">
+            <h2>Cryptographic Verification Engine</h2>
+            
+            <div class="verify-steps-visual" id="verify-steps-progress" style="display: none;">
+              <!-- Hashing -->
+              <div class="verify-step" id="vstep-decrypt">
+                <div class="vstep-indicator"><i class="fa-regular fa-circle"></i></div>
+                <div class="vstep-content">
+                  <h4>Decryption (ML-KEM & AES)</h4>
+                  <p>Processing payload encryption state...</p>
+                </div>
+              </div>
+              <!-- Hashing -->
+              <div class="verify-step" id="vstep-hash">
+                <div class="vstep-indicator"><i class="fa-regular fa-circle"></i></div>
+                <div class="vstep-content">
+                  <h4>Hash Regeneration</h4>
+                  <p>Computing SHA-256 hash of details...</p>
+                </div>
+              </div>
+              <!-- Signature Verification -->
+              <div class="verify-step" id="vstep-signature">
+                <div class="vstep-indicator"><i class="fa-regular fa-circle"></i></div>
+                <div class="vstep-content">
+                  <h4>ML-DSA-65 Signature Match</h4>
+                  <p>Verifying with Issuer Public Key...</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Default Placeholder -->
+            <div class="console-placeholder" id="verify-placeholder">
+              <i class="fa-solid fa-terminal"></i>
+              <p>Standing by. Select a certificate file or enter a database ID to verify authenticity, integrity, and non-repudiation.</p>
+            </div>
+
+            <!-- Verification Results Box -->
+            <div class="verify-result-box" id="verify-result-success" style="display: none;">
+              <div class="result-banner valid">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <h3>VERIFICATION SUCCESSFUL</h3>
+                  <p>Authenticity & integrity fully validated using ML-DSA.</p>
+                </div>
+              </div>
+
+              <!-- Verified Details -->
+              <div class="verified-details">
+                <h4>Decrypted Credentials & Metadata</h4>
+                <table class="details-table">
+                  <tr>
+                    <th>Student Name</th>
+                    <td id="v-result-name">Isha Rana</td>
+                  </tr>
+                  <tr>
+                    <th>Register Number</th>
+                    <td id="v-result-reg">2026CS8891</td>
+                  </tr>
+                  <tr>
+                    <th>Degree</th>
+                    <td id="v-result-degree">B.Tech AI & ML</td>
+                  </tr>
+                  <tr>
+                    <th>CGPA</th>
+                    <td id="v-result-cgpa">9.1</td>
+                  </tr>
+                  <tr>
+                    <th>Graduation Year</th>
+                    <td id="v-result-year">2026</td>
+                  </tr>
+                  <tr>
+                    <th>Certificate ID</th>
+                    <td id="v-result-id" class="monospace text-teal">QSC-ABCDE</td>
+                  </tr>
+                  <tr>
+                    <th>Issue Date</th>
+                    <td id="v-result-date">2026-07-18</td>
+                  </tr>
+                  <tr>
+                    <th>Issuer Authority</th>
+                    <td id="v-result-issuer">State Quantum University</td>
+                  </tr>
+                </table>
+              </div>
+            </div>
+
+            <!-- Verification Failed Box -->
+            <div class="verify-result-box" id="verify-result-failed" style="display: none;">
+              <div class="result-banner invalid">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <div>
+                  <h3>VERIFICATION FAILED</h3>
+                  <p id="v-failed-message">The digital signature is invalid. The record has been modified.</p>
+                </div>
+              </div>
+              <div class="alert alert-danger" style="margin-top: 15px;">
+                <i class="fa-solid fa-circle-exclamation"></i>
+                <div>
+                  <strong>Tamper Alert Triggered</strong>
+                  <p>The recomputed SHA-256 hash does not match the signature payload seal. This document has either been tampered with or is a complete forgery.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: Tamper Sandbox -->
+      <section id="view-sandbox" class="view-section">
+        <div class="sandbox-container">
+          <div class="glass-panel sandbox-editor-card">
+            <div class="sandbox-header">
+              <h2>Certificate Tamper Sandbox</h2>
+              <button class="btn btn-outline btn-sm" id="btn-sandbox-load-demo"><i class="fa-solid fa-file-signature"></i> Load Demo Certificate</button>
+            </div>
+            <p class="sandbox-intro">
+              This sandbox demonstrates the strength of digital integrity. Load a certificate JSON below, manually edit *any* parameter (e.g., change your CGPA, Student Name, or Year), and verify. See how a minor change immediately breaks the signature!
+            </p>
+            <div class="editor-wrapper">
+              <div class="editor-header">
+                <span>certificate.json</span>
+                <span class="editor-lang">JSON</span>
+              </div>
+              <textarea id="sandbox-editor" placeholder="Upload a certificate file or click 'Load Demo Certificate' to begin tampering..."></textarea>
+            </div>
+            <div class="sandbox-actions">
+              <button class="btn btn-danger btn-glow" id="btn-sandbox-verify"><i class="fa-solid fa-triangle-exclamation"></i> Test Altered Document</button>
+            </div>
+          </div>
+
+          <div class="glass-panel sandbox-results-card">
+            <h2>Integrity Comparison</h2>
+            
+            <div class="sandbox-placeholder" id="sandbox-placeholder-right">
+              <i class="fa-solid fa-microchip"></i>
+              <p>Load and modify certificate parameters to run the tamper sandbox simulation.</p>
+            </div>
+
+            <div class="sandbox-comparison" id="sandbox-comparison-box" style="display: none;">
+              <div class="hash-meter">
+                <div class="hash-meter-col">
+                  <h5>Original Cryptographic Seal</h5>
+                  <div class="hash-block monospace text-teal" id="sandbox-orig-hash">A3F4B9D8...</div>
+                </div>
+                <div class="hash-meter-col">
+                  <h5>Tampered Document Hash</h5>
+                  <div class="hash-block monospace text-danger animate-pulse" id="sandbox-new-hash">F83021BC...</div>
+                </div>
+              </div>
+
+              <div class="sandbox-status-alert alert" id="sandbox-alert-box">
+                <i id="sandbox-alert-icon" class="fa-solid fa-triangle-exclamation"></i>
+                <div id="sandbox-alert-text">
+                  <strong>Tamper Detected!</strong> Hashes do not align. Digital signature verification rejected.
+                </div>
+              </div>
+
+              <div class="terminal-box monospace" id="sandbox-console">
+                <div class="log-line">> Extracting signature and payload...</div>
+                <div class="log-line">> Payload successfully decoded.</div>
+                <div class="log-line">> Computing SHA-256 Hash...</div>
+                <div class="log-line">> Verifying signature using ML-DSA-65 University Public Key...</div>
+                <div class="log-line text-danger">> CRITICAL ERROR: Signature mismatch! Document rejected.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: University Keys -->
+      <section id="view-keys" class="view-section">
+        <div class="keys-grid">
+          <!-- Key Info Card -->
+          <div class="glass-panel keys-info-card">
+            <h2>State University Key Authority</h2>
+            <p>The integrity of all digital transcripts depends on the safety of the issuing institution's keypair. In ML-DSA (Module-Lattice Digital Signature Algorithm), the <strong>Private Key</strong> is kept strictly offline inside a high-security Hardware Security Module (HSM) to generate signatures, while the <strong>Public Key</strong> is distributed to verification authorities.</p>
+            
+            <div class="key-fingerprint-box">
+              <div class="key-label">Active Cryptographic Standard</div>
+              <div class="key-value text-teal">NIST FIPS-204 (ML-DSA-65)</div>
+            </div>
+            
+            <div class="key-fingerprint-box" style="margin-top: 15px;">
+              <div class="key-label">University Public Key SHA-256 Fingerprint</div>
+              <div class="key-value monospace text-purple" id="university-key-fingerprint">Loading...</div>
+            </div>
+
+            <div class="danger-zone-box">
+              <h3>Institution Safety Actions</h3>
+              <p>Should the university private key be compromised or routine rotations be scheduled, you can regenerate/rotate the university keys below. Any certificate issued *after* rotation must be verified using the new public key.</p>
+              <button class="btn btn-danger" id="btn-rotate-keys"><i class="fa-solid fa-rotate"></i> Rotate Institution Keys</button>
+            </div>
+          </div>
+
+          <!-- Hex Display Card -->
+          <div class="glass-panel keys-hex-card">
+            <h2>Active Public Key (ML-DSA-65)</h2>
+            <p class="sub-label">Length: 1952 bytes (hexadecimal format)</p>
+            <div class="key-hex-container monospace" id="university-public-key-hex">
+              Loading Public Key hex bytes...
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Client JavaScript -->
+  <script src="js/app.js"></script>
+</body>
+</html>
